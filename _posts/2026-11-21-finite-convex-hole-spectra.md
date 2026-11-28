@@ -33,7 +33,7 @@ The following table shows shapes with finite convex hole spectra.
 | ![N](/assets/images/2026-11-21/N.png "N")      | {3,5}       |  |
 | ![O](/assets/images/2026-11-21/O.png "O")      | {3,4}       |  |
 | ![P](/assets/images/2026-11-21/P.png "P")      | {8,9}       | Yoshiaki Araki |
-| ![Q](/assets/images/2026-11-21/Q.png "Q")      | {6,12,15}       | Karl Scherer |
+| ![Q](/assets/images/2026-11-21/Q.png "Q")      | {4,6,8,10, 12,14,15}       | Karl Scherer |
 | ![R](/assets/images/2026-11-21/R.png "R")      | {3,4,5,6,7,8}       |  |
 | ![S](/assets/images/2026-11-21/S.png "S")      | {8,9,18,19}       | Yoshiaki Araki |
 | ![T](/assets/images/2026-11-21/T.png "T")      | {7,8,9,12,14, 15,16,17,19,21, 23,24,25,28,29, 31,32,33,35,36, 38,39,41,42,43, 46,47}       | Karl Scherer, George Sicherman  |
